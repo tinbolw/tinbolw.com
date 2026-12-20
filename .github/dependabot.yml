@@ -11,3 +11,5 @@ updates:
         update-types:
           - "minor"
           - "patch"
+    assignees:
+      - "tinbolw"
